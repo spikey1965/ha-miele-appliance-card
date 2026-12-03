@@ -2,13 +2,13 @@
 
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5?logo=homeassistantcommunitystore&logoColor=white)](https://hacs.xyz/docs/faq/custom_repositories/) [![Validate](https://github.com/spikey1965/ha-miele-appliance-card/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/spikey1965/ha-miele-appliance-card/actions/workflows/validate.yml) [![Release](https://img.shields.io/github/v/release/spikey1965/ha-miele-appliance-card)](https://github.com/spikey1965/ha-miele-appliance-card/releases/latest) [![Downloads](https://img.shields.io/github/downloads/spikey1965/ha-miele-appliance-card/total)](https://github.com/spikey1965/ha-miele-appliance-card/releases) [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/bobgreggr)
 
-A washer and tumble dryer card for **Miele** machines that use Home Assistant's built-in
-[Miele integration](https://www.home-assistant.io/integrations/miele/).
+A washer and tumble dryer card for **Miele** machines that use Home Assistant's built-in [Miele integration](https://www.home-assistant.io/integrations/miele/). The machine is drawn on the card with a progress ring round the door, the time left on its display, and the laundry turning while it runs. You can start, pause, resume and stop a cycle from the card, and switch the machine off.
 
-The machine is drawn on the card with a progress ring round the door, the time left on its display, and the
-laundry turning while it runs. You can start, pause, resume and stop a cycle from the card, and switch the machine off.
+📖 [Step-by-step guide and live demo](https://mymediabuild.uk/home-assistant-miele-washer-dryer-card/) · ☕ [Buy me a coffee](https://buymeacoffee.com/bobgreggr)
 
-**📖 [Step-by-step guide and live demo](https://mymediabuild.uk/home-assistant-miele-washer-dryer-card/)** · **☕ [Buy me a coffee](https://buymeacoffee.com/bobgreggr)**
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=spikey1965&repository=ha-miele-appliance-card&category=plugin)
+
+![Washer running and dryer cooling down](images/running.png)
 
 > **Tested on a real Miele washer** (thanks **MrMoep**). I don't own a Miele myself, and the dryer has only been
 > tested against simulated states so far. If you have a Miele dryer, please [open an issue](../../issues) with your
@@ -17,9 +17,7 @@ laundry turning while it runs. You can start, pause, resume and stop a cycle fro
 Sister card of the [hOn washer & dryer card](https://github.com/spikey1965/ha-hon-appliance-card) (Haier, Candy, Hoover)
 and the [Candy card](https://github.com/spikey1965/ha-candy-appliance-card) (Candy Simply-Fi).
 
-![Washer running and dryer cooling down](images/running.png)
-
-## What it shows
+## What it does
 
 - Status: Off, On, Ready, Delayed start, Running (with the phase: Washing, Rinse, Spin, Drying, Cooldown ...), Paused, Finished, Error
 - Time left on the machine's display, the end time, and a progress ring round the door
@@ -50,12 +48,14 @@ The first time you use Marketplace, tick **I understand the risks and agree** an
 
 **On a version older than 2026.11?** Marketplace is still called HACS there. Search for the card in **HACS** the same way, and use **Download** in place of Install.
 
-**Manual:** copy `miele-appliance-card.js` to `/config/www/`, then add a dashboard resource
+### By hand
+
+copy `miele-appliance-card.js` to `/config/www/`, then add a dashboard resource
 (Settings → Dashboards → ⋮ → Resources): `/local/miele-appliance-card.js?v=1.0.0`, type **JavaScript module**.
 
 It can sit alongside the hOn card. They use different card names.
 
-## Use
+## Add the card
 
 ```yaml
 type: custom:miele-appliance-card
