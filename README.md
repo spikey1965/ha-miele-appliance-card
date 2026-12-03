@@ -1,5 +1,7 @@
 # Miele Appliance Card for Home Assistant
 
+[![Validate](https://github.com/spikey1965/ha-miele-appliance-card/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/spikey1965/ha-miele-appliance-card/actions/workflows/validate.yml) [![Release](https://img.shields.io/github/v/release/spikey1965/ha-miele-appliance-card)](https://github.com/spikey1965/ha-miele-appliance-card/releases/latest) [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/bobgreggr)
+
 A washer and tumble dryer card for **Miele** machines that use Home Assistant's built-in
 [Miele integration](https://www.home-assistant.io/integrations/miele/).
 
