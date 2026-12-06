@@ -2,7 +2,7 @@
 
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5?logo=homeassistantcommunitystore&logoColor=white)](https://hacs.xyz/docs/faq/custom_repositories/) [![Validate](https://github.com/spikey1965/ha-miele-appliance-card/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/spikey1965/ha-miele-appliance-card/actions/workflows/validate.yml) [![Release](https://img.shields.io/github/v/release/spikey1965/ha-miele-appliance-card)](https://github.com/spikey1965/ha-miele-appliance-card/releases/latest) [![Downloads](https://img.shields.io/github/downloads/spikey1965/ha-miele-appliance-card/total)](https://github.com/spikey1965/ha-miele-appliance-card/releases) [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/bobgreggr)
 
-A washer and tumble dryer card for **Miele** machines that use Home Assistant's built-in [Miele integration](https://www.home-assistant.io/integrations/miele/). The machine is drawn on the card with a progress ring round the door, the time left on its display, and the laundry turning while it runs. You can start, pause, resume and stop a cycle from the card, and switch the machine off.
+A washer and tumble dryer card for Miele machines that use Home Assistant's built-in [Miele integration](https://www.home-assistant.io/integrations/miele/). The machine is drawn on the card with a progress ring round the door, the time left on its display, and the laundry turning while it runs. You can start, pause, resume and stop a cycle from the card, and switch the machine off.
 
 📖 [Step-by-step guide and live demo](https://mymediabuild.uk/home-assistant-miele-washer-dryer-card/) · ☕ [Buy me a coffee](https://buymeacoffee.com/bobgreggr)
 
@@ -10,7 +10,7 @@ A washer and tumble dryer card for **Miele** machines that use Home Assistant's 
 
 ![Washer running and dryer cooling down](images/running.png)
 
-> **Tested on a real Miele washer** (thanks **MrMoep**). I don't own a Miele myself, and the dryer has only been
+> **Tested on a real Miele washer** (thanks to MrMoep). I don't own a Miele myself, and the dryer has only been
 > tested against simulated states so far. If you have a Miele dryer, please [open an issue](../../issues) with your
 > model and what you see.
 
@@ -50,7 +50,7 @@ The first time you use Marketplace, tick **I understand the risks and agree** an
 
 ### By hand
 
-copy `miele-appliance-card.js` to `/config/www/`, then add a dashboard resource
+Copy `miele-appliance-card.js` to `/config/www/`, then add a dashboard resource
 (Settings → Dashboards → ⋮ → Resources): `/local/miele-appliance-card.js?v=1.0.0`, type **JavaScript module**.
 
 It can sit alongside the hOn card. They use different card names.
@@ -102,12 +102,12 @@ such as `sensor.washing_machine` or `sensor.waschmaschine`.
 I build and look after this card in my spare time.
 
 - **Found a bug?** [Open an issue](../../issues/new/choose) and fill in the form. A screenshot and the entity list help a lot.
-- **Want another brand or integration?** Pull requests are very welcome. I can only test machines I own, so I can't promise to add new ones myself. Use the "Support for another machine" form so all the details are in one place.
+- **Want another brand or integration?** Pull requests are welcome. I can only test machines I own, so I can't promise to add new ones myself. Use the "Support for another machine" form so all the details are in one place.
 - **Like the card?** A ⭐ on GitHub helps other people find it, and you can [buy me a coffee](https://buymeacoffee.com/bobgreggr) ☕. More free Home Assistant cards and guides at [mymediabuild.uk](https://mymediabuild.uk).
 
 ## Thanks
 
-Built from **MrMoep**'s detailed write-up of the Miele entities on the hOn card's issue tracker, and tested by him
+Built from MrMoep's detailed write-up of the Miele entities on the hOn card's issue tracker, and tested by him
 on his own Miele washer (the Door line was his idea).
 Card by [My Media Build](https://mymediabuild.uk), with a [step-by-step guide](https://mymediabuild.uk/home-assistant-miele-washer-dryer-card/).
 If you find it useful, you can [buy me a coffee](https://buymeacoffee.com/bobgreggr) ☕ (no pressure).
