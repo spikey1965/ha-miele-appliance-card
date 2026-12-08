@@ -114,4 +114,4 @@ If you find it useful, you can [buy me a coffee](https://buymeacoffee.com/bobgre
 
 ## Licence
 
-MIT. Not affiliated with or endorsed by Miele.
+GPL-3.0-or-later, see [LICENSE](LICENSE). Copyright (C) 2026 My Media Build. Up to and including v1.0.0 it was released under the MIT licence. Not affiliated with or endorsed by Miele.

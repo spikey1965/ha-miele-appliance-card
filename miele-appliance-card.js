@@ -1,6 +1,6 @@
 // Miele appliance card for Home Assistant - washer + tumble dryer via Home Assistant's built-in Miele integration.
 // By My Media Build: https://mymediabuild.uk  - sister card of the hOn washer/dryer card (github.com/spikey1965/ha-hon-appliance-card)
-// Free and open source, MIT licence. If it's useful, you can buy me a coffee: https://buymeacoffee.com/bobgreggr
+// Free and open source, GPL-3.0-or-later licence. If it's useful, you can buy me a coffee: https://buymeacoffee.com/bobgreggr
 //
 //   type: custom:miele-appliance-card     the machine, with a progress ring round the door, the time on its display,
 //   appliance: washer                     the programme, temperature/spin or dryness and the end time. Start, Pause, Resume,
